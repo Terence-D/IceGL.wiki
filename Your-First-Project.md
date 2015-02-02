@@ -1,5 +1,3 @@
-Setting Up Your First Project
-=============================
 * Create a new Android Studio project, make sure you target API 15 or higher.
 * Choose to add a blank activity, accept other options as required
 * You will need to supply your own TTF Font file for text - many free ones are available online, but please check that the license matches your needs!  name the font `font.ttf` and place it in your assets folder.
