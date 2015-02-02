@@ -44,4 +44,4 @@ Setting Up Your First Project
             }
         }
 
-Congratulations, you have the beginnings of a functional GUI built with OpenGL ES 2.0 for your new game or application!
+Congratulations, you have the beginnings of a functional GUI built with OpenGL ES 2.0 for your new game or application!  Continue you on to [[Coding to IceGL|Coding-to-IceGL]]
