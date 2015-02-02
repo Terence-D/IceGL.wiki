@@ -1,8 +1,8 @@
-* Create a new Android Studio project, make sure you target API 15 or higher.
+* Create a new Android Studio project, make sure you target API 15 or higher
 * Choose to add a blank activity, accept other options as required
-* You will need to supply your own TTF Font file for text - many free ones are available online, but please check that the license matches your needs!  name the font `font.ttf` and place it in your assets folder.
+* You will need to supply your own TTF Font file for text - many free ones are available online, but please check that the license matches your needs!  name the font `font.ttf` and place it in your assets folder
 * The AAR you built in the Installation section can now be copied into your Android app `lib` folder
-* To have it picked up by your application, add the following to your apps `build.gradle` file, modify the app-debug name as required.  the repositories section goes under the android header:
+* To have it picked up by your application, add the following to your apps build.gradle file, modify the app-debug name as required.  the repositories section goes under the android header:
 
         repositories {
             flatDir {
