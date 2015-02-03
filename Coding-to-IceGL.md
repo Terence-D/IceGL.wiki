@@ -33,12 +33,35 @@ A [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/cont
 Similar to a [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html), this control will also allow the user to change the text by tapping on the displayed text.  An Android System dialog will appear and allow text input via the native Android OS (Onscreen Keyboard, Physical Keyboard, Voice, etc).  Text is Underlined to differentiate from a [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html).
 [Button](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Button.html)
 =====
-A button will listen for Touch events (via [[OnTouchListener|http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/OnTouchListener.html]]) and perform whatever action you specify.
-Checked Buttons
+A button will listen for Touch events (via [[OnTouchListener|http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/OnTouchListener.html]]) and perform whatever action you specify in the listener, for example:
+
+    myButton.onTouchListener = new OnTouchListener()
+    {
+    @Override
+    public boolean onTouch(MotionEvent event)
+    {
+            if (event.getAction() == MotionEvent.ACTION_UP)
+            {
+                activity.changeScreen(new anotherScreen(activity));
+                return true;
+            } else
+                return false;
+            }
+    };
+
+[Checked Button](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/CheckedButton.html)
 =============
+A Checked Button looks and behaves similar to a regular Button, however on pressed it retains it's state.  State is toggled by tapping on the button, and retrieved via [getStatus](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/CheckedButton.html#getStatus()).
 Grids
 ====
-Events
-=====
+By default, positioning and sizing of Controls on the screen are done via a 12 x 12 grid to ensure it looks similar on any screen size.  You can adjust (and retrieve) the tile count via the [ScreenConfiguration](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/ScreenConfiguration.html) class methods:
+* [getHorizontalTiles](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/ScreenConfiguration.html#getHorizontalTiles())
+* [getVerticalTiles](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/ScreenConfiguration.html#getVerticalTiles())
+* [setHorizontalTiles](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/ScreenConfiguration.html#setHorizontalTiles(int))
+* [setVerticalTiles](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/ScreenConfiguration.html#setVerticalTiles(int))
+
 Changing Screens
 ==============
+Moving between screens is handled via the [changeScreen](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLActivity.html#changeScreen(ca.coffeeshopstudio.icegl.gl.GLScreen)) method in the screens parent activity.  
+
+      activity.changeScreen(new anotherScreen(activity));
