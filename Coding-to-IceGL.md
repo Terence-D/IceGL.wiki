@@ -35,7 +35,7 @@ Text Entry
 Similar to a Label, this control will also allow the user to change the text by tapping on the Text.  An Android System dialog will appear and allow text input via the native Android OS (Onscreen Keyboard, Physical Keyboard, Voice, etc).  Text is Underlined to differentiate from Label.
 Buttons
 ======
-By using 
+A button will listen for Touch events (via [[OnTouchListener|http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/OnTouchListener.html]]) and perform whatever action you specify.
 Checked Buttons
 =============
 Grids
