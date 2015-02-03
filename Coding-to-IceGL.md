@@ -1,10 +1,8 @@
-Image Controls
+[Image](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Image.html)
 ==============
-The Image control is the simplest, most basic control.  It's designed to simply display a portion of a Texture atlas to the screen.  You'll need to first have a Texture to draw from by instantiating a `GLTexture`:
+The [Image](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Image.html) control is the simplest, most basic Control.  It's designed to simply display a portion of a [GLTexture](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLTexture.html) to the screen.  You'll need to first have a Texture to draw from by instantiating a [GLTexture](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLTexture.html).
 
-    GLTexture(Context context, java.lang.String atlasName, float spriteSize, float targetWidth, float targetHeight)
-
-At minimum, you'll have to specify the dimensions of the image and set the texture ID to the created texture.  The below code could be placed in your GLScreen's constructor:
+At minimum, you'll have to specify the dimensions of the image and set the texture ID to the created texture.  The below code could be placed in your [GLScreen](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLScreen.html) constructor:
     
     GLTexture myTexture = new GLTexture(context, "image.jpg", 32, 256, 256); //256x256 image, divided into 32px sized "tiles"
     Image myImage = new Image(this);
@@ -16,9 +14,9 @@ At minimum, you'll have to specify the dimensions of the image and set the textu
     myImage.setTexturePosition(0, 0); //set where in the texture we start drawing from
     myImage.setTextureOffset(1, 1); //determine how much of the texture we are using to draw.  1 indicates the entire texture
 
-Label
+[Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html)
 =====
-Labels display text messages on the screen.  You can specify Size, Color, and Justification.  Optionally you can specify a specific font for the label to appear different then the default font.ttf.
+A [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html) simply displays text to the screen.  You can specify Size, Color, and Justification.  Optionally you can specify a specific font for the label to appear different then the default font.ttf.
 
     Label myLabel = new Label(this);
     myLabel.setFontSize(24); 
@@ -30,11 +28,11 @@ Labels display text messages on the screen.  You can specify Size, Color, and Ju
     myLabel.setLeft(0); 
     myLabe.setWidth(ScreenConfiguration.getHorizontalTiles());
 
-Text Entry
+[Textbox](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Textbox.html)
 ==========
-Similar to a Label, this control will also allow the user to change the text by tapping on the Text.  An Android System dialog will appear and allow text input via the native Android OS (Onscreen Keyboard, Physical Keyboard, Voice, etc).  Text is Underlined to differentiate from Label.
-Buttons
-======
+Similar to a [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html), this control will also allow the user to change the text by tapping on the displayed text.  An Android System dialog will appear and allow text input via the native Android OS (Onscreen Keyboard, Physical Keyboard, Voice, etc).  Text is Underlined to differentiate from a [Label](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Label.html).
+[Button](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/Button.html)
+=====
 A button will listen for Touch events (via [[OnTouchListener|http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/controls/OnTouchListener.html]]) and perform whatever action you specify.
 Checked Buttons
 =============
