@@ -13,7 +13,7 @@
         dependencies {
             compile(name:'app-debug', ext:'aar')
         }
-* You can now open up the Activity you will be using, and modify it to inherit from `GLActivity`.  You also need to add a line in `onCreate()` to change to the first `GLScreen` you want the user to see in your application.  An example is below:
+* You can now open up the Activity you will be using, and modify it to inherit from [GLActivity](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLActivity.html).  You also need to add a line in `onCreate()` to change to the first [GLScreen](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLScreen.html) you want the user to see in your application.  An example is below:
 
         public class MainActivity extends GLActivity
         {
@@ -23,7 +23,7 @@
                 changeScreen (new WelcomeScreen(this));
             }
         }
-* The last step is to create a new class, this time inherited from `GLScreen`.  A very basic example that will show text on the screen is below:
+* The last step is to create a new class, this time inherited from [GLScreen](http://terence-d.github.io/IceGL/apidoc/ca/coffeeshopstudio/icegl/gl/GLScreen.html).  A very basic example that will show text on the screen is below:
     
         public class WelcomeScreen extends GLScreen
         {
