@@ -31,7 +31,8 @@ Labels display text messages on the screen.  You can specify Size, Color, and Ju
     myLabe.setWidth(ScreenConfiguration.getHorizontalTiles());
 
 Text Entry
-========
+==========
+Similar to a Label, this control will also allow the user to change the text by tapping on the Text.  An Android System dialog will appear and allow text input via the native Android OS (Onscreen Keyboard, Physical Keyboard, Voice, etc).  Text is Underlined to differentiate from Label.
 Buttons
 ======
 Checked Buttons
