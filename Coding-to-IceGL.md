@@ -18,10 +18,27 @@ At minimum, you'll have to specify the dimensions of the image and set the textu
 
 Label
 =====
-<h5>Text Entry</h5>
-<h5>Buttons</h5>
-<h5>Checked Buttons</h5>
-<h5>Grids</h5>
-<p>By default, 
-<h5>Events</h5>
-<h5>Changing Screens</h5>
+Labels display text messages on the screen.  You can specify Size, Color, and Justification.  Optionally you can specify a specific font for the label to appear different then the default font.ttf.
+
+    Label myLabel = new Label(this);
+    myLabel.setFontSize(24); 
+    myLabel.setColor(GLColor.Red);
+    myLabel.setText("Hello World!");
+    myLabel.setBottom(5); //set the image at the bottom of the screen
+    //the three settings below will ensure the text is centered
+    myLabel.setTextJustification(CENTER_JUSTIFY);
+    myLabel.setLeft(0); 
+    myLabe.setWidth(ScreenConfiguration.getHorizontalTiles());
+
+Text Entry
+========
+Buttons
+======
+Checked Buttons
+=============
+Grids
+====
+Events
+=====
+Changing Screens
+==============
